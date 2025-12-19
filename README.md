@@ -1,2 +1,3 @@
 # django-postgresql-docker
-A test using Django
+
+A project utilizing Django, Docker, YAML, and PostgreSQL
